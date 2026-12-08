@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Atividades de Introdução a Banco de Dados.">
+  <title>Atividades - Introdução a Banco de Dados</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --primary: #174ea6;
+      --primary-dark: #123b7a;
+      --background: #f4f7fb;
+      --surface: #ffffff;
+      --text: #202938;
+      --muted: #5f6b7a;
+      --border: #dce4ef;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--background);
+    }
+
+    header {
+      padding: 42px 20px 34px;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(1.65rem, 4vw, 2.35rem);
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 42px auto;
+      flex: 1;
+    }
+
+    .intro {
+      margin: 0 0 24px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .activity {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin: 16px 0;
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(24, 49, 83, 0.06);
+    }
+
+    .number {
+      display: grid;
+      place-items: center;
+      flex: 0 0 42px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      color: #fff;
+      background: var(--primary);
+      font-weight: 700;
+    }
+
+    .activity h2 {
+      margin: 0 0 4px;
+      font-size: 1.08rem;
+    }
+
+    .activity p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .activity a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .activity a:hover,
+    .activity a:focus {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+
+    .instructions {
+      margin-top: 28px;
+      padding: 22px 24px;
+      background: #eaf1fc;
+      border-left: 5px solid var(--primary);
+      border-radius: 8px;
+    }
+
+    .instructions h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+    }
+
+    .instructions p { margin: 0; }
+
+    footer {
+      padding: 22px 16px;
+      text-align: center;
+      color: #eaf1fc;
+      background: #172b4d;
+    }
+
+    footer p { margin: 0 0 8px; }
+
+    footer a {
+      color: #fff;
+      font-weight: 700;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 520px) {
+      .activity { align-items: flex-start; padding: 18px; }
+      main { margin: 28px auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Atividades - Introdução a Banco de Dados</h1>
+  </header>
+
+  <main>
+    <p class="intro">Acesse os materiais e realize as atividades propostas.</p>
+
+    <section class="activity" aria-labelledby="planilha-title">
+      <span class="number" aria-hidden="true">1</span>
+      <div>
+        <h2 id="planilha-title">Planilha modelo</h2>
+        <p><a href="https://docs.google.com/spreadsheets/d/1kIp8IUJwEVMST5CCCVkJ_2FXtaOshTnLu4hFP82gOrU/edit?usp=sharing"
+              target="_blank" rel="noopener noreferrer">Abrir planilha modelo</a></p>
+      </div>
+    </section>
+
+    <section class="activity" aria-labelledby="questoes-title">
+      <span class="number" aria-hidden="true">2</span>
+      <div>
+        <h2 id="questoes-title">Questões para resolver</h2>
+        <p><a href="Questões_Pedidos.pdf" target="_blank" rel="noopener noreferrer">Abrir Questões_Pedidos.pdf</a></p>
+      </div>
+    </section>
+
+    <section class="instructions" aria-labelledby="entrega-title">
+      <h2 id="entrega-title">Como entregar</h2>
+      <p>Crie um documento com a resolução das questões. Ao finalizar, salve ou exporte o documento no formato <strong>PDF</strong> e envie o arquivo para o repositório da aula.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ao concluir, registre sua entrega no formulário:</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSewfmsnsQx-YKgKiLMjOO0gCkUYzOmX-Ffw1vasv9OmctvC4g/viewform"
+       target="_blank" rel="noopener noreferrer">Acessar formulário de entrega</a>
+  </footer>
+</body>
+</html>
